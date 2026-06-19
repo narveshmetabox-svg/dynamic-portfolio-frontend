@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>Portfolio Admin Panel</h2>
+        </div>
+    </header>
+
+    <section class="dashboard">
+
+        <h1>Project Management</h1>
+        <p>Manage portfolio projects from the back office.</p>
+
+        <div class="form-container">
+
+            <h2>Add New Project</h2>
+
+            <form id="projectForm">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Project Title"
+                    required>
+
+                <textarea
+                    id="description"
+                    rows="5"
+                    placeholder="Project Description"
+                    required></textarea>
+
+                <button type="submit">
+                    <i class="fas fa-plus"></i>
+                    Add Project
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="projects-list">
+
+            <h2>Current Projects</h2>
+
+            <div id="projectContainer"></div>
+
+        </div>
+
+    </section>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
